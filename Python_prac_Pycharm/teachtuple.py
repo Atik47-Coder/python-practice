@@ -1,0 +1,10 @@
+name_age_cg=('Samia',24,3.89)
+print(name_age_cg)
+name,age,cg=name_age_cg
+print(name)
+print(cg)
+print(age)
+n1_age1_cg=('Atik',22,3.97)
+new_tuple=name_age_cg+n1_age1_cg
+print(new_tuple)
+print(name_age_cg[1])
